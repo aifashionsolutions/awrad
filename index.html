@@ -756,7 +756,7 @@ h2.sec-title{font-size:1.05rem;color:var(--gold);margin:22px 0 10px;font-weight:
     $('player').hidden = false;
     $('pl-toggle').textContent = 'إيقاف';
   }
-  function spriteSrc() { return (wird === 'morning' ? 'morning' : 'evening') + '.mp3'; }
+  function spriteSrc() { return wird === 'morning' ? 'sabah.mp3' : 'evening.mp3'; }
   function seekPlay(start, end) {
     var go = function () {
       try { audio.currentTime = start || 0; } catch (e) {}
